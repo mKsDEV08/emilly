@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Emilly & Pedro</title>
+  <meta name="description" content="O nosso álbum: cada foto, cada dia, desde o começo.">
+  <meta name="theme-color" content="#1f1534">
+  <meta name="color-scheme" content="light">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233b2560'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-style='italic' font-size='34' text-anchor='middle' fill='%23f6c873'%3EE%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,50..100;1,9..144,300..600,50..100&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <!-- lanternas soltas que acompanham a página inteira -->
+  <div class="drift" data-lanterns="7" aria-hidden="true"></div>
+
+  <a class="skip" href="#album">Pular para o álbum</a>
+
+  <header class="top wrap">
+    <a class="mark" href="#inicio" aria-label="Início">E<span>&amp;</span>P</a>
+    <nav aria-label="Seções">
+      <a class="link" href="#album">Álbum</a>
+      <a class="link" href="#nossas">Coisas nossas</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1 · Abertura + contador -->
+    <section class="hero" id="inicio" data-enter>
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow e-1">Pra você, gatinha</p>
+          <h1 class="hero__title">
+            <span class="line e-2"><em>Emilly,</em></span>
+            <span class="line e-3">esse é o nosso álbum.</span>
+          </h1>
+          <p class="lead e-4">Um lugar pra guardar cada foto, cada dia e cada “ksksksk” daqui pra frente. Ele cresce junto com a gente.</p>
+        </div>
+
+        <div class="clock e-5" id="contador" aria-live="polite">
+          <p class="clock__label">Namorando há</p>
+          <div class="clock__units">
+            <div class="unit unit--years" hidden><span class="num" data-u="anos">??</span><span class="u">anos</span></div>
+            <div class="unit"><span class="num" data-u="dias">??</span><span class="u">dias</span></div>
+            <div class="unit"><span class="num" data-u="horas">??</span><span class="u">horas</span></div>
+            <div class="unit"><span class="num" data-u="min">??</span><span class="u">min</span></div>
+            <div class="unit"><span class="num" data-u="seg">??</span><span class="u">seg</span></div>
+          </div>
+          <p class="clock__note" data-antes>Esse relógio só começa com um sim.</p>
+          <p class="clock__note" data-depois hidden>Desde domingo, 6 de dezembro de 2026, às 14h.</p>
+        </div>
+      </div>
+      <div class="scene" aria-hidden="true">
+        <div class="scene__sky"></div>
+        <div class="scene__dust"></div>
+        <div class="lanterns" data-lanterns="30"></div>
+        <div class="scene__glow"></div>
+        <div class="scene__water"></div>
+      </div>
+    </section>
+
+    <!-- 2 · A frase (acende palavra por palavra) -->
+    <section class="statement" aria-labelledby="frase-titulo">
+      <div class="wrap">
+        <h2 class="eyebrow" id="frase-titulo">Uma mensagem de 26 de novembro, 23h52</h2>
+        <blockquote class="statement__text" data-highlight>
+          O filósofo Immanuel Kant definiu a felicidade como todo momento que você gostaria que durasse mais. Cheguei à conclusão de que sou <strong>muito feliz com você.</strong>
+        </blockquote>
+        <p class="statement__aside">Você respondeu “Mesmo?? Nossaa. Aiiii. Te amo muitoo.” E eu, um minuto depois: “Que jeito nerd de flertar.” Ksksksk.</p>
+      </div>
+    </section>
+
+    <!-- 3 · O álbum, dia a dia -->
+    <section class="album" id="album" aria-labelledby="album-titulo" data-album="home">
+      <div class="wrap">
+        <div class="album__head">
+          <h2 class="h2" id="album-titulo">Nosso álbum, <em>dia a dia</em></h2>
+          <p class="album__meta"><span id="album-meta"></span> <a class="link" href="album.html">Ver tudo →</a></p>
+        </div>
+        <div id="album-dias"></div>
+        <div class="album__empty" id="album-vazio" hidden>
+          <p class="album__empty-title">As primeiras fotos chegam logo.</p>
+          <p>Cada dia que a gente viver vai ganhar uma página aqui.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 · Coisas nossas -->
+    <section class="ours" id="nossas" aria-labelledby="nossas-titulo">
+      <div class="wrap ours__grid">
+        <div class="ours__intro">
+          <h2 class="h2" id="nossas-titulo">Coisas que <em>são nossas</em></h2>
+          <p class="muted">Desde 17 de novembro, quando você desligou as mensagens temporárias, a gente trocou:</p>
+          <dl class="stats">
+            <div><dt>mensagens</dt><dd>6.426</dd></div>
+            <div><dt>“te amo”</dt><dd>127</dd></div>
+            <div><dt>crises de “ksksksk”</dt><dd>523</dd></div>
+            <div><dt>horas de ligação</dt><dd>10h43</dd></div>
+          </dl>
+        </div>
+        <ol class="things">
+          <li><span class="n">01</span><p><strong>O ursinho perfumado</strong>, que sempre perde o cheiro rápido demais.</p></li>
+          <li><span class="n">02</span><p><strong>A xuxinha</strong> que fica comigo pra matar a saudade.</p></li>
+          <li><span class="n">03</span><p><strong>Enrolados</strong>, o seu favorito da Disney, ainda na nossa lista.</p></li>
+          <li><span class="n">04</span><p><strong>A rosa</strong> que escolhi porque era a que mais lembrava você.</p></li>
+          <li><span class="n">05</span><p><strong>Brigadeiro</strong> esquecido na bolsa.</p></li>
+          <li><span class="n">06</span><p><strong>Pão com ovo</strong>, porque as melhores coisas são as mais simples.</p></li>
+          <li><span class="n">07</span><p><strong>O poke</strong> que a gente sempre combina.</p></li>
+          <li><span class="n">08</span><p><strong>A pescaria</strong> com a melhor companhia.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 5 · Final, com lanternas -->
+    <section class="close" aria-labelledby="final-titulo">
+      <div class="scene scene--close" aria-hidden="true">
+        <div class="scene__sky"></div>
+        <div class="scene__dust"></div>
+        <div class="lanterns" data-lanterns="34"></div>
+        <div class="scene__glow"></div>
+        <div class="scene__water"></div>
+      </div>
+      <div class="wrap close__inner">
+        <h2 class="close__title" id="final-titulo">Até o tempinho mais curto com você já é <em>extraordinário.</em></h2>
+        <p class="close__sign">Te amo, minha princesa.<br>— Pedro</p>
+        <button class="btn-ghost" type="button" data-lanterns-toggle aria-pressed="false">Pausar as lanternas</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot wrap">
+    <p>Feito à mão pra Emilly, com muito amor.</p>
+    <a class="link" href="#inicio">Voltar ao começo</a>
+  </footer>
+
+  <script src="lanternas.js"></script>
+  <script src="album/fotos.js"></script>
+  <script src="album.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Nosso álbum · Emilly & Pedro</title>
+  <meta name="description" content="Todas as nossas fotos, dia a dia, da mais recente para a mais antiga.">
+  <meta name="theme-color" content="#1f1534">
+  <meta name="color-scheme" content="light">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233b2560'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-style='italic' font-size='34' text-anchor='middle' fill='%23f6c873'%3EE%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,50..100;1,9..144,300..600,50..100&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="page-album">
+  <a class="skip" href="#album-dias">Pular para as fotos</a>
+
+  <header class="top wrap">
+    <a class="mark" href="index.html" aria-label="Início">E<span>&amp;</span>P</a>
+    <nav aria-label="Seções">
+      <a class="link" href="index.html">Início</a>
+      <a class="link" href="index.html#nossas">Coisas nossas</a>
+    </nav>
+  </header>
+
+  <div class="drift" data-lanterns="6" aria-hidden="true"></div>
+
+  <header class="pagehead">
+    <div class="scene" aria-hidden="true">
+      <div class="scene__sky"></div>
+      <div class="scene__dust"></div>
+      <div class="lanterns" data-lanterns="18"></div>
+      <div class="scene__glow"></div>
+    </div>
+    <div class="wrap pagehead__inner" id="album-head">
+      <h1 class="pagehead__title">Nosso álbum, <em>dia a dia</em></h1>
+      <p class="pagehead__meta"><span id="album-meta"></span> · do mais recente pro mais antigo</p>
+    </div>
+  </header>
+
+  <main class="album album--page" data-album="pagina">
+    <div class="wrap">
+      <div id="album-dias"></div>
+      <div class="album__empty" id="album-vazio" hidden>
+        <p class="album__empty-title">As primeiras fotos chegam logo.</p>
+        <p>Cada dia que a gente viver vai ganhar uma página aqui.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="foot wrap">
+    <p>Feito à mão pra Emilly, com muito amor.</p>
+    <a class="link" href="index.html">Voltar ao começo</a>
+  </footer>
+
+  <dialog class="viewer" id="viewer" aria-label="Foto ampliada">
+    <figure class="viewer__fig">
+      <img id="viewer-img" alt="">
+    </figure>
+    <div class="viewer__bar">
+      <p id="viewer-date"></p>
+      <p id="viewer-count" class="muted"></p>
+    </div>
+    <button class="viewer__btn viewer__prev" type="button" data-go="-1" aria-label="Foto anterior">‹</button>
+    <button class="viewer__btn viewer__next" type="button" data-go="1" aria-label="Próxima foto">›</button>
+    <button class="viewer__btn viewer__close" type="button" data-close aria-label="Fechar">✕</button>
+  </dialog>
+
+  <script src="lanternas.js"></script>
+  <script src="album/fotos.js"></script>
+  <script src="album.js"></script>
+</body>
+</html>
