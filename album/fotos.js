@@ -1,4 +1,4 @@
-// Gerado por atualizar-album.mjs em 2026-12-06T00:18:57. Não edite à mão: rode o script de novo.
+// Gerado por atualizar-album.mjs em 2026-12-06T00:22:45. Não edite à mão: rode o script de novo.
 window.ALBUM = {
  "fotos": [
   {
