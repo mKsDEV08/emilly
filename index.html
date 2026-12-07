@@ -26,6 +26,7 @@
   <header class="top wrap">
     <a class="mark" href="#inicio" aria-label="Início">E<span>&amp;</span>P</a>
     <nav aria-label="Seções">
+      <a class="link" href="#sim">O sim</a>
       <a class="link" href="#album">Álbum</a>
       <a class="link" href="#nossas">Coisas nossas</a>
     </nav>
@@ -66,7 +67,25 @@
       </div>
     </section>
 
-    <!-- 2 · A frase (acende palavra por palavra) -->
+    <!-- 2 · A área do sim (fotos escolhidas em sim.json) -->
+    <section class="sim" id="sim" aria-labelledby="sim-titulo" data-sim hidden>
+      <div class="scene scene--sim" aria-hidden="true">
+        <div class="scene__sky"></div>
+        <div class="scene__dust"></div>
+        <div class="lanterns" data-lanterns="26"></div>
+        <div class="scene__glow"></div>
+      </div>
+      <div class="wrap sim__inner">
+        <p class="eyebrow">Domingo, 6 de dezembro de 2026</p>
+        <h2 class="sim__title" id="sim-titulo">Você disse <em>sim.</em></h2>
+        <p class="sim__lead">O dia em que o relógio lá de cima começou a contar. Guardei aqui do jeitinho que foi.</p>
+        <figure class="sim__hero" id="sim-destaque"></figure>
+        <ol class="sim__fotos" id="sim-fotos" aria-label="O dia do sim, em ordem"></ol>
+        <a class="sim__todas" id="sim-todas" href="album.html#dia-2026-12-06">Ver o dia no álbum →</a>
+      </div>
+    </section>
+
+    <!-- 3 · A frase (acende palavra por palavra) -->
     <section class="statement" aria-labelledby="frase-titulo">
       <div class="wrap">
         <h2 class="eyebrow" id="frase-titulo">Uma mensagem de 26 de novembro, 23h52</h2>
@@ -77,7 +96,7 @@
       </div>
     </section>
 
-    <!-- 3 · O álbum, dia a dia -->
+    <!-- 4 · O álbum, dia a dia -->
     <section class="album" id="album" aria-labelledby="album-titulo" data-album="home">
       <div class="wrap">
         <div class="album__head">
@@ -92,7 +111,7 @@
       </div>
     </section>
 
-    <!-- 4 · Coisas nossas -->
+    <!-- 5 · Coisas nossas -->
     <section class="ours" id="nossas" aria-labelledby="nossas-titulo">
       <div class="wrap ours__grid">
         <div class="ours__intro">
@@ -140,9 +159,23 @@
     <a class="link" href="#inicio">Voltar ao começo</a>
   </footer>
 
+  <dialog class="viewer" id="viewer" aria-label="Foto ampliada">
+    <figure class="viewer__fig">
+      <img id="viewer-img" alt="">
+    </figure>
+    <div class="viewer__bar">
+      <p id="viewer-date"></p>
+      <p id="viewer-count" class="muted"></p>
+    </div>
+    <button class="viewer__btn viewer__prev" type="button" data-go="-1" aria-label="Foto anterior">‹</button>
+    <button class="viewer__btn viewer__next" type="button" data-go="1" aria-label="Próxima foto">›</button>
+    <button class="viewer__btn viewer__close" type="button" data-close aria-label="Fechar">✕</button>
+  </dialog>
+
   <script src="lanternas.js"></script>
   <script src="album/fotos.js"></script>
   <script src="album.js"></script>
+  <script src="sim.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

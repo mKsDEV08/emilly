@@ -1,4 +1,4 @@
-// Gerado por atualizar-album.mjs em 2026-12-06T00:22:45. Não edite à mão: rode o script de novo.
+// Gerado por atualizar-album.mjs em 2026-12-07T09:57:21. Não edite à mão: rode o script de novo.
 window.ALBUM = {
  "fotos": [
   {
@@ -546,9 +546,215 @@ window.ALBUM = {
    "w": 540,
    "h": 720,
    "date": "2026-12-04T21:38:07"
+  },
+  {
+   "src": "album/img/d9873bc846aa.jpg",
+   "thumb": "album/thumb/d9873bc846aa.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-05T21:09:46"
+  },
+  {
+   "src": "album/img/4de8ffcb95ed.jpg",
+   "thumb": "album/thumb/4de8ffcb95ed.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-05T21:20:18"
+  },
+  {
+   "src": "album/img/25425f9c1ec5.jpg",
+   "thumb": "album/thumb/25425f9c1ec5.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-05T21:20:31"
+  },
+  {
+   "src": "album/img/affb68308fc5.jpg",
+   "thumb": "album/thumb/affb68308fc5.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-05T21:24:17"
+  },
+  {
+   "src": "album/img/37c42adc2f39.jpg",
+   "thumb": "album/thumb/37c42adc2f39.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-05T21:24:30"
+  },
+  {
+   "src": "album/img/6f31a21bdb0d.jpg",
+   "thumb": "album/thumb/6f31a21bdb0d.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-06T10:46:13"
+  },
+  {
+   "src": "album/img/de4fb913fedf.jpg",
+   "thumb": "album/thumb/de4fb913fedf.jpg",
+   "w": 720,
+   "h": 540,
+   "date": "2026-12-06T13:09:39"
+  },
+  {
+   "src": "album/img/3c798f0f0397.jpg",
+   "thumb": "album/thumb/3c798f0f0397.jpg",
+   "w": 720,
+   "h": 540,
+   "date": "2026-12-06T13:09:42"
+  },
+  {
+   "src": "album/img/782ae75b49a4.jpg",
+   "thumb": "album/thumb/782ae75b49a4.jpg",
+   "w": 720,
+   "h": 540,
+   "date": "2026-12-06T13:09:44"
+  },
+  {
+   "src": "album/img/02654a63d72a.jpg",
+   "thumb": "album/thumb/02654a63d72a.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-06T13:10:35"
+  },
+  {
+   "src": "album/img/c7c3201c5954.jpg",
+   "thumb": "album/thumb/c7c3201c5954.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-06T13:47:11"
+  },
+  {
+   "src": "album/img/299e53cda39b.jpg",
+   "thumb": "album/thumb/299e53cda39b.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-06T13:47:23"
+  },
+  {
+   "src": "album/img/231ba3a711d9.jpg",
+   "thumb": "album/thumb/231ba3a711d9.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-06T13:48:29"
+  },
+  {
+   "src": "album/img/33798c2a5488.jpg",
+   "thumb": "album/thumb/33798c2a5488.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-06T16:12:57"
+  },
+  {
+   "src": "album/img/f6e102e11cae.jpg",
+   "thumb": "album/thumb/f6e102e11cae.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-06T16:13:46"
+  },
+  {
+   "src": "album/img/3cc487643b81.jpg",
+   "thumb": "album/thumb/3cc487643b81.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-06T16:14:54"
+  },
+  {
+   "src": "album/img/30294e844306.jpg",
+   "thumb": "album/thumb/30294e844306.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-06T21:55:21"
+  },
+  {
+   "src": "album/img/9ccb845625b5.jpg",
+   "thumb": "album/thumb/9ccb845625b5.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-06T21:55:36"
+  },
+  {
+   "src": "album/img/f2cc60e24d4e.jpg",
+   "thumb": "album/thumb/f2cc60e24d4e.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-06T22:28:08"
+  },
+  {
+   "src": "album/img/e076cd5d7ed6.jpg",
+   "thumb": "album/thumb/e076cd5d7ed6.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-06T22:45:00"
+  },
+  {
+   "src": "album/img/46306c2e96bc.jpg",
+   "thumb": "album/thumb/46306c2e96bc.jpg",
+   "w": 541,
+   "h": 720,
+   "date": "2026-12-07T09:48:46"
   }
  ],
  "notas": {
   "2026-12-06": "O dia do sim."
- }
+ },
+ "sim": [
+  {
+   "src": "album/img/3c798f0f0397.jpg",
+   "thumb": "album/thumb/3c798f0f0397.jpg",
+   "w": 720,
+   "h": 540,
+   "date": "2026-12-06T13:09:42",
+   "legenda": "Eu, tentando guardar o segredo."
+  },
+  {
+   "src": "album/img/02654a63d72a.jpg",
+   "thumb": "album/thumb/02654a63d72a.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-06T13:10:35",
+   "legenda": "Almoço de domingo, de mãos dadas."
+  },
+  {
+   "src": "album/img/c7c3201c5954.jpg",
+   "thumb": "album/thumb/c7c3201c5954.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-06T13:47:11",
+   "legenda": "Você disse sim."
+  },
+  {
+   "src": "album/img/299e53cda39b.jpg",
+   "thumb": "album/thumb/299e53cda39b.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-06T13:47:23",
+   "legenda": "As nossas alianças.",
+   "destaque": true
+  },
+  {
+   "src": "album/img/231ba3a711d9.jpg",
+   "thumb": "album/thumb/231ba3a711d9.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-06T13:48:29",
+   "legenda": "A mais linda do domingo."
+  },
+  {
+   "src": "album/img/9ccb845625b5.jpg",
+   "thumb": "album/thumb/9ccb845625b5.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-06T21:55:36",
+   "legenda": "Agora eu te carrego no colo oficialmente."
+  },
+  {
+   "src": "album/img/e076cd5d7ed6.jpg",
+   "thumb": "album/thumb/e076cd5d7ed6.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-06T22:45:00",
+   "legenda": "Minha namorada. Ainda tô me acostumando a falar isso."
+  }
+ ]
 };

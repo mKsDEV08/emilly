@@ -127,6 +127,48 @@
     return a;
   }
 
+  // ── visualizador ───────────────────────────────────────────
+  const viewer = document.getElementById('viewer');
+  if (viewer) {
+  const vImg = document.getElementById('viewer-img');
+  const vDate = document.getElementById('viewer-date');
+  const vCount = document.getElementById('viewer-count');
+  let lista = [], atual = 0, lastFocus = null;
+
+  function show(i) {
+    atual = (i + lista.length) % lista.length;
+    const f = lista[atual];
+    vImg.classList.remove('swap'); void vImg.offsetWidth; vImg.classList.add('swap');
+    vImg.src = f.src;
+    vImg.alt = `Foto de ${longDate(f.date)}, ${hora(f.date)}`;
+    vDate.textContent = f.legenda || `${longDate(f.date)} · ${hora(f.date)}`;
+    vCount.textContent = (f.legenda ? `${hora(f.date)} · ` : '') + `${atual + 1} de ${lista.length}`;
+    [atual + 1, atual - 1].forEach(j => { const n = lista[(j + lista.length) % lista.length]; if (n) new Image().src = n.src; });
+  }
+  function openViewer(l, i, from) { lista = l; lastFocus = from; show(i); viewer.showModal(); }
+
+  viewer.addEventListener('click', e => {
+    const go = e.target.closest('[data-go]');
+    if (go) { show(atual + +go.dataset.go); return; }
+    if (e.target.closest('[data-close]') || e.target === viewer || e.target.classList.contains('viewer__fig')) viewer.close();
+  });
+  viewer.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') { e.preventDefault(); show(atual + 1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); show(atual - 1); }
+  });
+  viewer.addEventListener('close', () => { if (lastFocus) lastFocus.focus({ preventScroll: true }); });
+  let tx = null, ty = null;
+  viewer.addEventListener('touchstart', e => { tx = e.touches[0].clientX; ty = e.touches[0].clientY; }, { passive: true });
+  viewer.addEventListener('touchend', e => {
+    if (tx === null) return;
+    const dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) show(atual + (dx < 0 ? 1 : -1));
+    else if (dy > 90 && Math.abs(dy) > Math.abs(dx)) viewer.close();
+    tx = null;
+  });
+  window.AlbumViewer = openViewer;
+  }
+
   // ── página inicial: só os últimos dias ─────────────────────
   if (modo === 'home') {
     const box = document.getElementById('album-dias');
@@ -199,7 +241,7 @@
       if (im.complete && im.naturalWidth) done();
       b.appendChild(im); grid.appendChild(b);
     });
-    grid.addEventListener('click', e => { const b = e.target.closest('.ph'); if (b) openViewer(lista, +b.dataset.k, b); });
+    grid.addEventListener('click', e => { const b = e.target.closest('.ph'); if (b && window.AlbumViewer) window.AlbumViewer(lista, +b.dataset.k, b); });
 
     // dia anterior / seguinte
     const pos = dias.indexOf(dia);
@@ -221,42 +263,4 @@
   addEventListener('hashchange', route);
   route();
 
-  // ── visualizador ───────────────────────────────────────────
-  const viewer = document.getElementById('viewer');
-  const vImg = document.getElementById('viewer-img');
-  const vDate = document.getElementById('viewer-date');
-  const vCount = document.getElementById('viewer-count');
-  let lista = [], atual = 0, lastFocus = null;
-
-  function show(i) {
-    atual = (i + lista.length) % lista.length;
-    const f = lista[atual];
-    vImg.classList.remove('swap'); void vImg.offsetWidth; vImg.classList.add('swap');
-    vImg.src = f.src;
-    vImg.alt = `Foto de ${longDate(f.date)}, ${hora(f.date)}`;
-    vDate.textContent = `${longDate(f.date)} · ${hora(f.date)}`;
-    vCount.textContent = `${atual + 1} de ${lista.length}`;
-    [atual + 1, atual - 1].forEach(j => { const n = lista[(j + lista.length) % lista.length]; if (n) new Image().src = n.src; });
-  }
-  function openViewer(l, i, from) { lista = l; lastFocus = from; show(i); viewer.showModal(); }
-
-  viewer.addEventListener('click', e => {
-    const go = e.target.closest('[data-go]');
-    if (go) { show(atual + +go.dataset.go); return; }
-    if (e.target.closest('[data-close]') || e.target === viewer || e.target.classList.contains('viewer__fig')) viewer.close();
-  });
-  viewer.addEventListener('keydown', e => {
-    if (e.key === 'ArrowRight') { e.preventDefault(); show(atual + 1); }
-    if (e.key === 'ArrowLeft') { e.preventDefault(); show(atual - 1); }
-  });
-  viewer.addEventListener('close', () => { if (lastFocus) lastFocus.focus({ preventScroll: true }); });
-  let tx = null, ty = null;
-  viewer.addEventListener('touchstart', e => { tx = e.touches[0].clientX; ty = e.touches[0].clientY; }, { passive: true });
-  viewer.addEventListener('touchend', e => {
-    if (tx === null) return;
-    const dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty;
-    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) show(atual + (dx < 0 ? 1 : -1));
-    else if (dy > 90 && Math.abs(dy) > Math.abs(dx)) viewer.close();
-    tx = null;
-  });
 })();
