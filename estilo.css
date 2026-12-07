@@ -567,3 +567,5 @@ main, .foot, .pagehead { position: relative; z-index: 1; }
   .js .sim__hero { transform: none; }
   .js .polaroid { transform: rotate(var(--tilt)); }
 }
+.sim__quote { margin: 56px auto 0; max-width: 30ch; color: var(--on-night-muted); font-size: 15px; }
+.sim__quote q { display: block; margin-top: 10px; font: italic 400 26px/1.3 var(--font-display); font-variation-settings: "SOFT" 100; color: var(--gold-soft); quotes: "“" "”"; }

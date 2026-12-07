@@ -1,4 +1,4 @@
-// Gerado por atualizar-album.mjs em 2026-12-07T09:57:21. Não edite à mão: rode o script de novo.
+// Gerado por atualizar-album.mjs em 2026-12-07T10:02:26. Não edite à mão: rode o script de novo.
 window.ALBUM = {
  "fotos": [
   {
@@ -548,6 +548,13 @@ window.ALBUM = {
    "date": "2026-12-04T21:38:07"
   },
   {
+   "src": "album/img/a42d5db25335.jpg",
+   "thumb": "album/thumb/a42d5db25335.jpg",
+   "w": 541,
+   "h": 720,
+   "date": "2026-12-05T19:20:00"
+  },
+  {
    "src": "album/img/d9873bc846aa.jpg",
    "thumb": "album/thumb/d9873bc846aa.jpg",
    "w": 540,
@@ -686,17 +693,11 @@ window.ALBUM = {
    "w": 540,
    "h": 720,
    "date": "2026-12-06T22:45:00"
-  },
-  {
-   "src": "album/img/46306c2e96bc.jpg",
-   "thumb": "album/thumb/46306c2e96bc.jpg",
-   "w": 541,
-   "h": 720,
-   "date": "2026-12-07T09:48:46"
   }
  ],
  "notas": {
-  "2026-12-06": "O dia do sim."
+  "2026-12-06": "O dia do sim.",
+  "2026-12-05": "Sua apresentação de dança. E você nem tropeçou na saia."
  },
  "sim": [
   {
@@ -713,7 +714,7 @@ window.ALBUM = {
    "w": 540,
    "h": 720,
    "date": "2026-12-06T13:10:35",
-   "legenda": "Almoço de domingo, de mãos dadas."
+   "legenda": "O almoço que eu fiz pra gente, de mãos dadas."
   },
   {
    "src": "album/img/c7c3201c5954.jpg",
