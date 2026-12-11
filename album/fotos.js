@@ -1,4 +1,4 @@
-// Gerado por atualizar-album.mjs em 2026-12-07T10:02:26. Não edite à mão: rode o script de novo.
+// Gerado por atualizar-album.mjs em 2026-12-11T09:18:53. Não edite à mão: rode o script de novo.
 window.ALBUM = {
  "fotos": [
   {
@@ -693,11 +693,103 @@ window.ALBUM = {
    "w": 540,
    "h": 720,
    "date": "2026-12-06T22:45:00"
+  },
+  {
+   "src": "album/img/ae807f2cf0c8.jpg",
+   "thumb": "album/thumb/ae807f2cf0c8.jpg",
+   "w": 720,
+   "h": 540,
+   "date": "2026-12-07T19:40:57"
+  },
+  {
+   "src": "album/img/6c63ae689f58.jpg",
+   "thumb": "album/thumb/6c63ae689f58.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-07T19:48:34"
+  },
+  {
+   "src": "album/img/94dd20ba596e.jpg",
+   "thumb": "album/thumb/94dd20ba596e.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-07T19:48:40"
+  },
+  {
+   "src": "album/img/78c193e7a014.jpg",
+   "thumb": "album/thumb/78c193e7a014.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-08T21:25:51"
+  },
+  {
+   "src": "album/img/24b057cf5b00.jpg",
+   "thumb": "album/thumb/24b057cf5b00.jpg",
+   "w": 720,
+   "h": 540,
+   "date": "2026-12-08T22:40:03"
+  },
+  {
+   "src": "album/img/8f9f21abf63f.jpg",
+   "thumb": "album/thumb/8f9f21abf63f.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-09T16:24:57"
+  },
+  {
+   "src": "album/img/d365f134055f.jpg",
+   "thumb": "album/thumb/d365f134055f.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-09T16:25:06"
+  },
+  {
+   "src": "album/img/3bc3167a11db.jpg",
+   "thumb": "album/thumb/3bc3167a11db.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-09T17:18:08"
+  },
+  {
+   "src": "album/img/47eb8641104b.jpg",
+   "thumb": "album/thumb/47eb8641104b.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-10T17:47:52"
+  },
+  {
+   "src": "album/img/82c76216bcad.jpg",
+   "thumb": "album/thumb/82c76216bcad.jpg",
+   "w": 720,
+   "h": 540,
+   "date": "2026-12-10T17:47:54"
+  },
+  {
+   "src": "album/img/6541ef1e618d.jpg",
+   "thumb": "album/thumb/6541ef1e618d.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-10T17:47:58"
+  },
+  {
+   "src": "album/img/9e32b765c536.jpg",
+   "thumb": "album/thumb/9e32b765c536.jpg",
+   "w": 540,
+   "h": 720,
+   "date": "2026-12-10T17:48:05"
+  },
+  {
+   "src": "album/img/499cb9e09e39.jpg",
+   "thumb": "album/thumb/499cb9e09e39.jpg",
+   "w": 405,
+   "h": 720,
+   "date": "2026-12-11T01:00:58"
   }
  ],
  "notas": {
   "2026-12-06": "O dia do sim.",
-  "2026-12-05": "Sua apresentação de dança. E você nem tropeçou na saia."
+  "2026-12-05": "Sua apresentação de dança. E você nem tropeçou na saia.",
+  "2026-12-10": "Você foi pra goiania. 😢"
  },
  "sim": [
   {
